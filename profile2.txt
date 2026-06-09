@@ -3,3 +3,4 @@ Email:ponnu@gmail.com
 phone no: 1234567891
 age:34
 id:234
+place:kochi
